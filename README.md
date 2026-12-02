@@ -17,7 +17,7 @@ I run production support for the PROFITS core banking system at Relational FS, a
 
 I also build the tools my team relies on, and outside work I co-founded and built [vendoraa.store](https://vendoraa.store), a marketplace that gives small Kenyan businesses their own online shop with M-Pesa payments.
 
-- **Now:** Senior Technical Support Engineer at Relational FS, and Co-founder and Lead Engineer at Vendora
+- **Now:** Senior Technical and Database Engineer at Relational FS, and Co-founder and Lead Engineer at Vendora
 - **Good at:** SQL Server performance, blocking and deadlocks, partitioning and archiving, Oracle AWR, CI/CD, Linux and Windows servers
 - **Learning:** AWS, GCP and SRE practices
 - **Off the keyboard:** Arsenal for life
